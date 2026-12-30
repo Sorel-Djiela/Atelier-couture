@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path android:fillColor="#7A2E4D" android:pathData="M0,0h48v48H0z" />
+    <!-- Une aiguille et son fil -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3" android:strokeLineCap="round" android:pathData="M13,35L35,13" />
+    <path android:strokeColor="#F2C14E" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M33,15C42,24 24,28 30,38" />
+</vector>
